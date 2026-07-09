@@ -1,0 +1,6 @@
+{
+  "name": "Telkomsel Career Journey",
+  "description": "An interactive Career Portal & Candidate Journey Experience simulation featuring Telkomsel-inspired branding, visualizing step-by-step applicant flow and ATS processing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
